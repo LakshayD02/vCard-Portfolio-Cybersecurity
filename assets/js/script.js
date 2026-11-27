@@ -136,6 +136,31 @@ for (let i = 0; i < formInputs.length; i++) {
 
 
 
+// resume timeline toggle
+const timelineBtns = document.querySelectorAll("[data-timeline-btn]");
+const timelineSections = document.querySelectorAll("[data-timeline-section]");
+
+for (let i = 0; i < timelineBtns.length; i++) {
+  timelineBtns[i].addEventListener("click", function () {
+    const target = this.dataset.timelineBtn;
+
+    for (let j = 0; j < timelineBtns.length; j++) {
+      const isSelected = timelineBtns[j] === this;
+      timelineBtns[j].classList.toggle("active", isSelected);
+      timelineBtns[j].setAttribute("aria-selected", String(isSelected));
+    }
+
+    for (let j = 0; j < timelineSections.length; j++) {
+      timelineSections[j].classList.toggle(
+        "active",
+        timelineSections[j].dataset.timelineSection === target
+      );
+    }
+  });
+}
+
+
+
 // page navigation variables
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
