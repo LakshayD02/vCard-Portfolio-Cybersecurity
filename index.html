@@ -160,6 +160,12 @@
             </a>
           </li>
 
+          <li class="social-item">
+            <a href="https://www.internationalbookofrecords.com/records/youngest-to-complete-maximum-internships/" target="_blank" rel="noopener noreferrer" class="social-link" title="International Book of Records" aria-label="International Book of Records Achievement">
+              <ion-icon name="trophy-outline"></ion-icon>
+            </a>
+          </li>
+
         </ul>
 
       </div>
@@ -542,14 +548,21 @@
 
   <header>
     <h2 class="h2 article-title">Resume</h2>
-
-    <a href="https://drive.google.com/file/d/1lCPDeM1__uAbN2jKjLM1vzJstSR0msAG/view?usp=drive_link" target="_blank" class="resume-btn" style="max-width: 220px;">
-      <ion-icon name="download-outline"></ion-icon>
-      <span>Download Resume</span>
-    </a>
   </header>
 
-  <section class="timeline">
+  <div class="timeline-toggle" role="tablist" aria-label="Resume timeline">
+    <button type="button" class="timeline-toggle-btn active" data-timeline-btn="education" role="tab" aria-selected="true">
+      <ion-icon name="school-outline"></ion-icon>
+      <span>Education</span>
+    </button>
+
+    <button type="button" class="timeline-toggle-btn" data-timeline-btn="experience" role="tab" aria-selected="false">
+      <ion-icon name="briefcase-outline"></ion-icon>
+      <span>Experience</span>
+    </button>
+  </div>
+
+  <section class="timeline active" data-timeline-section="education">
 
     <div class="title-wrapper">
       <div class="icon-box">
@@ -590,7 +603,7 @@
 
   </section>
 
-  <section class="timeline">
+  <section class="timeline" data-timeline-section="experience">
 
     <div class="title-wrapper">
       <div class="icon-box">
@@ -629,6 +642,11 @@
     </ol>
 
   </section>
+
+  <a href="https://drive.google.com/file/d/1lCPDeM1__uAbN2jKjLM1vzJstSR0msAG/view?usp=drive_link" target="_blank" class="resume-btn">
+    <ion-icon name="download-outline"></ion-icon>
+    <span>Download Resume</span>
+  </a>
 
   <section class="skill">
     <h3 class="h3 skills-title">My skills</h3>
@@ -701,6 +719,16 @@
         </div>
         <div class="skill-progress-bg">
           <div class="skill-progress-fill" style="width: 50%;"></div>
+        </div>
+      </li>
+
+      <li class="skills-item">
+        <div class="title-wrapper">
+          <h5 class="h5">Web Application Security</h5>
+          <data value="85">85%</data>
+        </div>
+        <div class="skill-progress-bg">
+          <div class="skill-progress-fill" style="width: 85%;"></div>
         </div>
       </li>
     </ul>
